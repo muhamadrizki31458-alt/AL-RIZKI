@@ -1,0 +1,6 @@
+{
+  "name": "AL-RIZKY — Toko Perlengkapan Ibadah",
+  "description": "Toko perlengkapan sholat dan ibadah AL-RIZKY bernuansa masjid dengan pembayaran terintegrasi dan pelacakan pengiriman otomatis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
